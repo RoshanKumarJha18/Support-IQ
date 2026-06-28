@@ -1,11 +1,19 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
+
 
 const Login = () => {
+  
   return (
-    <div>
-      <div>
-        <h1>Welcome to Support IQ</h1>
-        
+    <div className='h-screen w-full  bg-black text-white flex items-center justify-center'>
+      <div className='p-3'>
+        <h1 className='text-5xl font-bold mb-3 '>Sign In</h1>
+        <h2 className='text-2xl mb-6'>New user? <span className='text-orange-600'><Link to='/'>Create an account</Link></span></h2>
+        <form>
+          <input type="text" placeholder='Enter Email or User ID' className='w-full p-3 rounded-xl mb-6 border border-white/20 text-white placeholder:text-gray-300 outline-none focus:border-white focus:ring-2 focus:ring-blue-400/30' />
+          <input type="password" placeholder='enter your Password' className='w-full p-3 rounded-xl mb-6 border border-white/20 text-white placeholder:text-gray-300 outline-none focus:border-white focus:ring-2 focus:ring-blue-400/30'/>
+          <button type='submit' className='w-full py-3 rounded-xl bg-orange-500/80 hover:bg-orange-600 text-white font-semibold transition-all duration-300 hover:scale-[1.02]'>Login</button>
+        </form>
       </div>
     </div>
   )

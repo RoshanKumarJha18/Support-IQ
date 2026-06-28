@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { registerUser } from '../services/authApi'
 import toast from "react-hot-toast"
+import { Link } from 'react-router-dom'
 
 
 const Register = () => {
@@ -61,7 +62,7 @@ const Register = () => {
       </h1>
 
       <p className="text-gray-200 text-2xl mt-2 mb-8">
-        Already have an account? <span className='text-orange-600'>Sign In</span>
+        Already have an account? <span className='text-orange-600'><Link to='/login'>Sign In</Link></span>
       </p>
 
       <form onSubmit={handleSubmit} className="space-y-5">
