@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { registerUser } from '../services/authApi'
 import toast from "react-hot-toast"
 
+
 const Register = () => {
     const [Name,setName] = useState("")
     const [Email,setEmail] = useState("")
@@ -27,24 +28,94 @@ const Register = () => {
     }
 
   return (
-    <div className = "h-screen flex items-center justify-center ">
-     <div className = "h-160 w-140 rounded-2xl  bg-white shadow-lg p-8 border-2 border-gray-300">
-        <h1 className = "text-2xl font-bold mb-4 text-center">Welcome to Support IQ</h1>
-      <p className = "text-gray-600 text-center">Please fill out the form to create an account.</p>
-      <form onSubmit={handleSubmit}>
-        <input value={Name} onChange={(e)=>{setName(e.target.value)}} type="text" placeholder="Enter your Username" className = "w-full p-2 border border-gray-300 rounded mb-4" />
-        <input value={Email} onChange={(e)=>{setEmail(e.target.value)}} type="email" placeholder="Enter your Email" className = "w-full p-2 border border-gray-300 rounded mb-4" />
-        <input value={Password} onChange={(e)=>{setPassword(e.target.value)}} type="password" placeholder="Enter your Password" className = "w-full p-2 border border-gray-300 rounded mb-4" />
-        <button type="submit" className = "w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Register</button>
-    
+    <div className="relative min-h-screen overflow-hidden">
 
-      </form>
-     </div>
+  {/* Blurred Background */}
+  <div
+    className="
+      absolute inset-0
+      bg-black
+      bg-cover
+      bg-bottom
+      blur-md
+      scale-110
+    "
+  ></div>
+
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-black/30"></div>
+
+  {/* Content */}
+  <div className="relative flex min-h-screen items-center justify-center">
+    <div
+      className="
+        w-[560px]
+        rounded-3xl
        
-     
-      
+    
+        p-10
+      "
+    >
+      <h1 className="text-5xl font-bold text-white ">
+        Sign Up
+      </h1>
+
+      <p className="text-gray-200 text-2xl mt-2 mb-8">
+        Already have an account? <span className='text-orange-600'>Sign In</span>
+      </p>
+
+      <form onSubmit={handleSubmit} className="space-y-5">
+        <input
+          value={Name}
+          onChange={(e) => setName(e.target.value)}
+          type="text"
+          placeholder="Enter your Username"
+          className="w-full p-3 rounded-xl  border border-white/20 text-white placeholder:text-gray-300 outline-none focus:border-white focus:ring-2 focus:ring-blue-400/30"
+        />
+
+        <input
+          value={Email}
+          onChange={(e) => setEmail(e.target.value)}
+          type="email"
+          placeholder="Enter your Email"
+          className="w-full p-3 rounded-xl border border-white/20 text-white placeholder:text-gray-300 outline-none focus:border-white focus:ring-1 focus:ring-blue-400/30"
+        />
+
+        <input
+          value={Password}
+          onChange={(e) => setPassword(e.target.value)}
+          type="password"
+          placeholder="Enter your Password"
+          className="w-full p-3 rounded-xl border border-white/20 text-white placeholder:text-gray-300 outline-none focus:border-white focus:ring-2 focus:ring-blue-400/30"
+        />
+
+      <input
+    type="checkbox"
+    id="terms"
+    className="h-4 w-4 accent-orange-500 cursor-pointer"
+  />
+
+  <label
+    htmlFor="terms"
+    className="text-sm text-white cursor-pointer"
+  >
+    I accept the{" "}
+    <span className="text-blue-300 hover:underline">
+      Terms & Conditions
+    </span>
+  </label>
+
+        <button
+          type="submit"
+          className="w-full py-3 rounded-xl bg-orange-500/80 hover:bg-orange-600 text-white font-semibold transition-all duration-300 hover:scale-[1.02]"
+        >
+          Register Now
+        </button>
+      </form>
     </div>
-  )
+  </div>
+</div>
+  );
 }
 
 export default Register
