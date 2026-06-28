@@ -1,15 +1,21 @@
-import React from 'react'
-import Login from './Pages/Login'
-import Register from './Pages/Register'
+import { useState } from "react";
+import Register from "./Pages/Register";
+import Loading from "./Pages/Loading";
 import { Toaster } from "react-hot-toast";
+function App() {
+  const [loading, setLoading] = useState(true);
 
-const App = () => {
   return (
-    <div>
-    <Register />
-    <Toaster />
-    </div>
-  )
+    <>
+      <Register />
+
+      {loading && (
+        <Loading onComplete={() => setLoading(false)} />
+      )}
+
+      <Toaster />
+    </>
+  );
 }
 
-export default App
+export default App;
