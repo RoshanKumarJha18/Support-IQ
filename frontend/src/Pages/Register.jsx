@@ -90,7 +90,7 @@ const Register = () => {
           className="w-full p-3 rounded-xl border border-white/20 text-white placeholder:text-gray-300 outline-none focus:border-white focus:ring-2 focus:ring-blue-400/30"
         />
 
-      <input
+ <div className='flex items-center gap-3'>     <input
     type="checkbox"
     id="terms"
     className="h-4 w-4 accent-orange-500 cursor-pointer"
@@ -104,7 +104,7 @@ const Register = () => {
     <span className="text-blue-300 hover:underline">
       Terms & Conditions
     </span>
-  </label>
+  </label></div>
 
         <button
           type="submit"

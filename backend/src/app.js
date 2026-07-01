@@ -3,6 +3,9 @@ const app = express();
 const authRoutes = require('./routes/auth.routes');
 const cookieParser = require('cookie-parser');
 const cors = require('cors')
+const morgan = require('morgan');
+
+app.use(morgan('dev'));
 
 
 app.use(express.json());
