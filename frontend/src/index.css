@@ -1,1 +1,24 @@
 @import "tailwindcss";
+@font-face{
+    font-family: 'sh1';
+    src: url('/Manrope-VariableFont_wght.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'sh2';
+    src: url('/NeueMachina-Light.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'sh3';
+    src: url('/NeueMachina-Regular.ttf') format('truetype');
+}
+@font-face{
+    font-family: 'sh4';
+    src: url('/NeueMachina-Ultrabold.ttf') format('truetype');
+}
+
+@theme {
+  --font-sh1: "sh1";
+  --font-sh2: "sh2";
+  --font-sh3: "sh3";
+  --font-sh4: "sh4";
+}

@@ -27,10 +27,10 @@ const Login = () => {
   
   
   return (
-    <div className='h-screen w-full  bg-black text-white flex items-center justify-center'>
+    <div className='h-screen w-full font-sh2  bg-black text-white flex items-center justify-center'>
       <div className='p-3'>
         <h1 className='text-5xl font-bold mb-3 '>Sign In</h1>
-        <h2 className='text-2xl mb-6'>New user? <span className='text-orange-600'><Link to='/'>Create an account</Link></span></h2>
+        <h2 className='text-2xl mb-6'>New user? <span className='text-orange-600'><Link to='/register'>Create an account</Link></span></h2>
         <form onSubmit = {handleSubmit}>
           <input 
             type="text" 

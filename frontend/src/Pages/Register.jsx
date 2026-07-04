@@ -29,7 +29,7 @@ const Register = () => {
     }
 
   return (
-    <div className="relative min-h-screen overflow-hidden">
+    <div className="relative min-h-screen font-sh2 overflow-hidden">
 
   {/* Blurred Background */}
   <div
