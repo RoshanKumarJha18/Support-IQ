@@ -22,3 +22,141 @@
   --font-sh3: "sh3";
   --font-sh4: "sh4";
 }
+
+:root {
+  --fontSize: 5;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(120deg, #5c2fa6 13.57%, #5a36c0 98.38%);
+  color: #fff;
+}
+
+#wrapper {
+  overflow: hidden;
+}
+
+#content {
+  min-height: 100vh;
+}
+
+.spacer {
+  height: 70vh;
+}
+
+.title {
+  font-size: max(2vw, 24px);
+  line-height: 1.1;
+  padding-bottom: 0.4em;
+  color: rgb(255, 255, 255);
+  text-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+.text {
+  font-size: max(1vw, 15px);
+  line-height: 1.4;
+  overflow: hidden;
+  padding-bottom: 20px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.accordions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20vh;
+}
+
+.accordion {
+  background: linear-gradient(200deg, rgb(29, 145, 252) 13.57%, rgb(90, 54, 192) 98.38%);
+  width: max(50vw, 280px);
+  padding: 25px 30px 10px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  box-shadow: 0 30px 30px -10px rgba(0, 0, 0, 0.3);
+}
+
+.accordion-2 {
+  background: linear-gradient(200deg, rgb(242, 136, 133) 13.57%, rgb(233, 79, 102) 98.38%);
+}
+
+.accordion-3 {
+  background: linear-gradient(200deg, rgb(101, 187, 118) 13.57%, rgb(70, 111, 171) 98.38%);
+}
+
+.accordion-4 {
+  background: linear-gradient(200deg, #c215d1 13.57%, #9813a1 98.38%);
+}
+
+@media (max-width: 480px) {
+  .accordion {
+    padding: 15px 20px 8px;
+  }
+  .title {
+    font-size: 20px;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  display: inline-flex;
+  min-width: 200%;
+  animation: marquee 12s linear infinite;
+}
+
+.marquee-group {
+  display: inline-flex;
+  align-items: center;
+}
+
+.stage {
+  perspective: 1000px;
+}
+
+.tube {
+  perspective: 1000px;
+}
+
+.tube__inner {
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.line {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-style: preserve-3d;
+  transform-origin: center;
+  white-space: nowrap;
+  font-size: clamp(3rem, 5vw, 8rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  color: rgba(255, 255, 255, 0.85);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.line span {
+  display: inline-block;
+  transform: translate(-50%, -50%);
+}
+
+.line-text {
+  display: inline-block;
+  padding: 0.2em 0.4em;
+}
+
+.line--1 {
+  transform: translate(-50%, -50%);
+}
