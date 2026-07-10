@@ -3,6 +3,7 @@ import Navbar from "../components/Navbar";
 import About from "./About";
 import Contact from "./Contact";
 import Hero from "./Hero";
+import An from "./An";
 
 const Home = () => {
   return (
@@ -11,6 +12,7 @@ const Home = () => {
         <Navbar />
         <Hero />
         <About />
+        <An />
         <Contact />
       </div>
     </div>
