@@ -82,7 +82,7 @@ export default function Loading({ onComplete }) {
 }, [onComplete]);
 
   return (
-    <div className="loading-screen fixed inset-0 z-[9999] flex items-center justify-center overflow-hidden bg-black">
+    <div className="loading-screen fixed inset-0 z-[9999999999999] flex items-center justify-center overflow-hidden bg-black">
   <div className="logo flex w-full flex-col items-center justify-center px-6">
     <svg
       className="w-full max-w-[900px] h-auto"
